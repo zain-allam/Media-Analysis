@@ -1,0 +1,6 @@
+window,articles,sentences,mode,negative_proportion,neutral_proportion,positive_proportion
+W1,4,84,negative,0.7619047619047619,0.13095238095238096,0.10714285714285714
+W2,4,100,negative,0.58,0.21,0.21
+W3,4,96,negative,0.53125,0.25,0.21875
+W4,0,0,,,,
+W5,2,41,negative,0.6341463414634146,0.12195121951219512,0.24390243902439024

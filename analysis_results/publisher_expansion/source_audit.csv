@@ -1,0 +1,39 @@
+publisher,url,url_date,window,status,date_evidence
+New York Times,https://www.nytimes.com/2023/04/08/world/middleeast/rockets-lebanon-hamas-hezbollah-israel.html,2023-04-08,W1,included,URL and displayed publication date match
+New York Times,https://www.nytimes.com/2023/06/14/world/asia/china-mahmoud-abbas-xi-jinping.html,2023-06-14,W1,included,URL and displayed publication date match
+New York Times,https://www.nytimes.com/2023/09/07/world/middleeast/mahmoud-abbas-video-antisemitic.html,2023-09-07,W1,included,URL and displayed publication date match
+New York Times,https://www.nytimes.com/2023/10/03/world/middleeast/israeli-herders-west-bank.html,2023-10-03,W1,included,URL and displayed publication date match
+New York Times,https://www.nytimes.com/2023/12/21/world/middleeast/israel-gaza-bomb-investigation.html,2023-12-21,W2,included,URL and displayed publication date match
+New York Times,https://www.nytimes.com/2024/01/27/world/middleeast/gaza-war-israel-hamas-negotiations.html,2024-01-27,W2,included,URL and displayed publication date match
+New York Times,https://www.nytimes.com/2024/04/30/us/politics/biden-israel-college-protest.html,2024-04-30,W3,included,URL and displayed publication date match
+New York Times,https://www.nytimes.com/2024/05/01/opinion/student-protests-gaza.html,2024-05-01,W3,included,URL and displayed publication date match
+New York Times,https://www.nytimes.com/2024/04/30/nyregion/antisemitism-republicans-johnson-college-protests.html,2024-04-30,W3,included,URL and displayed publication date match
+New York Times,https://www.nytimes.com/2024/05/01/nyregion/columbia-university-protests-arrests.html,2024-05-01,W3,included,URL and displayed publication date match
+New York Times,https://www.nytimes.com/2024/09/07/world/middleeast/american-slain-west-bank-eygi.html,2024-09-07,W4,included,URL and displayed publication date match
+New York Times,https://www.nytimes.com/2024/09/19/world/middleeast/saudi-israel-relations.html,2024-09-19,W4,included,URL and displayed publication date match
+New York Times,https://www.nytimes.com/2024/10/20/opinion/hamas-colleges-free-speech.html,2024-10-20,W4,included,URL and displayed publication date match
+New York Times,https://www.nytimes.com/2024/11/07/opinion/democrats-israel-gaza-war.html,2024-11-07,W4,included,URL and displayed publication date match
+New York Times,https://www.nytimes.com/2024/11/25/arts/design/nan-goldin-germany-gaza.html,2024-11-25,W4,included,URL and displayed publication date match
+New York Times,https://www.nytimes.com/2025/04/15/world/middleeast/gaza-medics-autopsies-israel.html,2025-04-15,W5,included,URL and displayed publication date match
+New York Times,https://www.nytimes.com/2025/04/25/us/politics/trump-student-visa-cancellations.html,2025-04-25,W5,included,URL and displayed publication date match
+New York Times,https://www.nytimes.com/2025/05/18/us/project-esther-heritage-foundation-palestine.html,2025-05-18,W5,included,URL and displayed publication date match
+New York Times,https://www.nytimes.com/2025/04/01/us/israel-gaza-student-protests-canary-mission.html,2025-04-01,W5,included,URL and displayed publication date match
+Washington Post,https://www.washingtonpost.com/world/2023/05/11/palestinian-islamic-jihad-gaza-israel/,2023-05-11,W1,included,URL date and displayed update date fall in the same window
+Washington Post,https://www.washingtonpost.com/world/2023/09/21/gaza-israel-hamas-palestinians-conflict/,2023-09-21,W1,included,URL and displayed publication date match
+Washington Post,https://www.washingtonpost.com/world/2023/02/22/israel-palestinian-violence-timeline/,2023-02-22,,outside study windows,
+Washington Post,https://www.washingtonpost.com/world/2024/01/01/israel-hamas-war-gaza-news-palestine/,2024-01-01,W2,live blog excluded,
+Washington Post,https://www.washingtonpost.com/world/2023/11/08/israel-war-news-hamas-gaza-palestine/,2023-11-08,W2,live blog excluded,
+Washington Post,https://www.washingtonpost.com/dc-md-va/2024/01/13/march-for-gaza-dc-rally-israel-hamas-war/,2024-01-13,W2,included,URL and displayed update date match; publication date not independently displayed
+Washington Post,https://www.washingtonpost.com/nation/2024/01/24/columbia-palestinian-gaza-israel-campus/,2024-01-24,W2,included,URL and displayed publication date match
+Washington Post,https://www.washingtonpost.com/politics/2024/03/18/biden-democrats-protesters-gaza/,2024-03-18,W2,included,URL and displayed publication date match
+Washington Post,https://www.washingtonpost.com/education/2024/04/18/columbia-student-gaza-protests-nypd/,2024-04-18,W3,included,URL and displayed update date match; publication date not independently displayed
+Washington Post,https://www.washingtonpost.com/education/2024/04/23/college-student-antiwar-protests-israel-palestine/,2024-04-23,W3,included,URL date and displayed update date fall in the same window
+Washington Post,https://www.washingtonpost.com/education/2024/04/23/map-student-protests-arrests-universities-us/,2024-04-23,W3,included,URL date and displayed update date fall in the same window
+Washington Post,https://www.washingtonpost.com/education/2024/04/23/protests-american-university-israel-gaza-college-campus/,2024-04-23,W3,included,URL and displayed publication date match
+Washington Post,https://www.washingtonpost.com/education/2024/08/30/dc-area-colleges-fall-demonstrations/,2024-08-30,W4,included,URL date and displayed update date fall in the same window
+Washington Post,https://www.washingtonpost.com/education/2024/09/12/new-college-protest-rules/,2024-09-12,W4,included,URL and displayed publication date match
+Washington Post,https://www.washingtonpost.com/education/2024/10/07/israel-gaza-college-protests-october-7-attacks/,2024-10-07,W4,included,URL and displayed update date match; publication date not independently displayed
+Washington Post,https://www.washingtonpost.com/education/2024/09/04/columbia-university-israel-gaza-student-protests/,2024-09-04,W4,included,URL and displayed publication date match
+Washington Post,https://www.washingtonpost.com/education/2025/04/24/ice-arrest-mahmoud-khalil-no-warrant/,2025-04-24,W5,included,URL date and displayed update date fall in the same window
+Washington Post,https://www.washingtonpost.com/education/2025/05/07/columbia-university-library-gaza-protest/,2025-05-07,W5,included,URL and displayed update date match; publication date not independently displayed
+Washington Post,https://www.washingtonpost.com/immigration/2025/04/22/mahmoud-khalil-columbia-palestinian-activist-son-birth/,2025-04-22,W5,included,URL and displayed update date match; publication date not independently displayed

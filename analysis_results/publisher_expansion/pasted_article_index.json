@@ -1,0 +1,272 @@
+{
+  "New York Times": [
+    {
+      "url": "https://www.nytimes.com/2023/04/08/world/middleeast/rockets-lebanon-hamas-hezbollah-israel.html",
+      "url_date": "2023-04-08",
+      "candidate_window": "W1",
+      "first_paragraph": 2,
+      "last_paragraph": 208
+    },
+    {
+      "url": "https://www.nytimes.com/2023/06/14/world/asia/china-mahmoud-abbas-xi-jinping.html",
+      "url_date": "2023-06-14",
+      "candidate_window": "W1",
+      "first_paragraph": 209,
+      "last_paragraph": 288
+    },
+    {
+      "url": "https://www.nytimes.com/2023/09/07/world/middleeast/mahmoud-abbas-video-antisemitic.html",
+      "url_date": "2023-09-07",
+      "candidate_window": "W1",
+      "first_paragraph": 289,
+      "last_paragraph": 356
+    },
+    {
+      "url": "https://www.nytimes.com/2023/10/03/world/middleeast/israeli-herders-west-bank.html",
+      "url_date": "2023-10-03",
+      "candidate_window": "W1",
+      "first_paragraph": 357,
+      "last_paragraph": 484
+    },
+    {
+      "url": "https://www.nytimes.com/2023/12/21/world/middleeast/israel-gaza-bomb-investigation.html",
+      "url_date": "2023-12-21",
+      "candidate_window": "W2",
+      "first_paragraph": 485,
+      "last_paragraph": 542
+    },
+    {
+      "url": "https://www.nytimes.com/2024/01/27/world/middleeast/gaza-war-israel-hamas-negotiations.html",
+      "url_date": "2024-01-27",
+      "candidate_window": "W2",
+      "first_paragraph": 543,
+      "last_paragraph": 653
+    },
+    {
+      "url": "https://www.nytimes.com/2024/04/30/us/politics/biden-israel-college-protest.html",
+      "url_date": "2024-04-30",
+      "candidate_window": "W3",
+      "first_paragraph": 654,
+      "last_paragraph": 729
+    },
+    {
+      "url": "https://www.nytimes.com/2024/05/01/opinion/student-protests-gaza.html",
+      "url_date": "2024-05-01",
+      "candidate_window": "W3",
+      "first_paragraph": 730,
+      "last_paragraph": 809
+    },
+    {
+      "url": "https://www.nytimes.com/2024/04/30/nyregion/antisemitism-republicans-johnson-college-protests.html",
+      "url_date": "2024-04-30",
+      "candidate_window": "W3",
+      "first_paragraph": 810,
+      "last_paragraph": 872
+    },
+    {
+      "url": "https://www.nytimes.com/2024/05/01/nyregion/columbia-university-protests-arrests.html",
+      "url_date": "2024-05-01",
+      "candidate_window": "W3",
+      "first_paragraph": 873,
+      "last_paragraph": 989
+    },
+    {
+      "url": "https://www.nytimes.com/2024/09/07/world/middleeast/american-slain-west-bank-eygi.html",
+      "url_date": "2024-09-07",
+      "candidate_window": "W4",
+      "first_paragraph": 990,
+      "last_paragraph": 1062
+    },
+    {
+      "url": "https://www.nytimes.com/2024/09/19/world/middleeast/saudi-israel-relations.html",
+      "url_date": "2024-09-19",
+      "candidate_window": "W4",
+      "first_paragraph": 1063,
+      "last_paragraph": 1116
+    },
+    {
+      "url": "https://www.nytimes.com/2024/10/20/opinion/hamas-colleges-free-speech.html",
+      "url_date": "2024-10-20",
+      "candidate_window": "W4",
+      "first_paragraph": 1117,
+      "last_paragraph": 1185
+    },
+    {
+      "url": "https://www.nytimes.com/2024/11/07/opinion/democrats-israel-gaza-war.html",
+      "url_date": "2024-11-07",
+      "candidate_window": "W4",
+      "first_paragraph": 1186,
+      "last_paragraph": 1252
+    },
+    {
+      "url": "https://www.nytimes.com/2024/11/25/arts/design/nan-goldin-germany-gaza.html",
+      "url_date": "2024-11-25",
+      "candidate_window": "W4",
+      "first_paragraph": 1253,
+      "last_paragraph": 1355
+    },
+    {
+      "url": "https://www.nytimes.com/2025/04/15/world/middleeast/gaza-medics-autopsies-israel.html",
+      "url_date": "2025-04-15",
+      "candidate_window": "W5",
+      "first_paragraph": 1356,
+      "last_paragraph": 1430
+    },
+    {
+      "url": "https://www.nytimes.com/2025/04/25/us/politics/trump-student-visa-cancellations.html",
+      "url_date": "2025-04-25",
+      "candidate_window": "W5",
+      "first_paragraph": 1431,
+      "last_paragraph": 1506
+    },
+    {
+      "url": "https://www.nytimes.com/2025/05/18/us/project-esther-heritage-foundation-palestine.html",
+      "url_date": "2025-05-18",
+      "candidate_window": "W5",
+      "first_paragraph": 1507,
+      "last_paragraph": 1671
+    },
+    {
+      "url": "https://www.nytimes.com/2025/04/01/us/israel-gaza-student-protests-canary-mission.html",
+      "url_date": "2025-04-01",
+      "candidate_window": "W5",
+      "first_paragraph": 1672,
+      "last_paragraph": 1778
+    }
+  ],
+  "Washington Post": [
+    {
+      "url": "https://www.washingtonpost.com/world/2023/05/11/palestinian-islamic-jihad-gaza-israel/",
+      "url_date": "2023-05-11",
+      "candidate_window": "W1",
+      "first_paragraph": 2,
+      "last_paragraph": 144
+    },
+    {
+      "url": "https://www.washingtonpost.com/world/2023/09/21/gaza-israel-hamas-palestinians-conflict/",
+      "url_date": "2023-09-21",
+      "candidate_window": "W1",
+      "first_paragraph": 145,
+      "last_paragraph": 288
+    },
+    {
+      "url": "https://www.washingtonpost.com/world/2023/02/22/israel-palestinian-violence-timeline/",
+      "url_date": "2023-02-22",
+      "candidate_window": null,
+      "first_paragraph": 289,
+      "last_paragraph": 482
+    },
+    {
+      "url": "https://www.washingtonpost.com/world/2024/01/01/israel-hamas-war-gaza-news-palestine/",
+      "url_date": "2024-01-01",
+      "candidate_window": "W2",
+      "first_paragraph": 483,
+      "last_paragraph": 662
+    },
+    {
+      "url": "https://www.washingtonpost.com/world/2023/11/08/israel-war-news-hamas-gaza-palestine/",
+      "url_date": "2023-11-08",
+      "candidate_window": "W2",
+      "first_paragraph": 663,
+      "last_paragraph": 1070
+    },
+    {
+      "url": "https://www.washingtonpost.com/dc-md-va/2024/01/13/march-for-gaza-dc-rally-israel-hamas-war/",
+      "url_date": "2024-01-13",
+      "candidate_window": "W2",
+      "first_paragraph": 1071,
+      "last_paragraph": 1206
+    },
+    {
+      "url": "https://www.washingtonpost.com/nation/2024/01/24/columbia-palestinian-gaza-israel-campus/",
+      "url_date": "2024-01-24",
+      "candidate_window": "W2",
+      "first_paragraph": 1207,
+      "last_paragraph": 1331
+    },
+    {
+      "url": "https://www.washingtonpost.com/politics/2024/03/18/biden-democrats-protesters-gaza/",
+      "url_date": "2024-03-18",
+      "candidate_window": "W2",
+      "first_paragraph": 1332,
+      "last_paragraph": 1474
+    },
+    {
+      "url": "https://www.washingtonpost.com/education/2024/04/18/columbia-student-gaza-protests-nypd/",
+      "url_date": "2024-04-18",
+      "candidate_window": "W3",
+      "first_paragraph": 1475,
+      "last_paragraph": 1617
+    },
+    {
+      "url": "https://www.washingtonpost.com/education/2024/04/23/college-student-antiwar-protests-israel-palestine/",
+      "url_date": "2024-04-23",
+      "candidate_window": "W3",
+      "first_paragraph": 1618,
+      "last_paragraph": 1749
+    },
+    {
+      "url": "https://www.washingtonpost.com/education/2024/04/23/map-student-protests-arrests-universities-us/",
+      "url_date": "2024-04-23",
+      "candidate_window": "W3",
+      "first_paragraph": 1750,
+      "last_paragraph": 1890
+    },
+    {
+      "url": "https://www.washingtonpost.com/education/2024/04/23/protests-american-university-israel-gaza-college-campus/",
+      "url_date": "2024-04-23",
+      "candidate_window": "W3",
+      "first_paragraph": 1891,
+      "last_paragraph": 2010
+    },
+    {
+      "url": "https://www.washingtonpost.com/education/2024/08/30/dc-area-colleges-fall-demonstrations/",
+      "url_date": "2024-08-30",
+      "candidate_window": "W4",
+      "first_paragraph": 2011,
+      "last_paragraph": 2168
+    },
+    {
+      "url": "https://www.washingtonpost.com/education/2024/09/12/new-college-protest-rules/",
+      "url_date": "2024-09-12",
+      "candidate_window": "W4",
+      "first_paragraph": 2169,
+      "last_paragraph": 2308
+    },
+    {
+      "url": "https://www.washingtonpost.com/education/2024/10/07/israel-gaza-college-protests-october-7-attacks/",
+      "url_date": "2024-10-07",
+      "candidate_window": "W4",
+      "first_paragraph": 2309,
+      "last_paragraph": 2458
+    },
+    {
+      "url": "https://www.washingtonpost.com/education/2024/09/04/columbia-university-israel-gaza-student-protests/",
+      "url_date": "2024-09-04",
+      "candidate_window": "W4",
+      "first_paragraph": 2459,
+      "last_paragraph": 2604
+    },
+    {
+      "url": "https://www.washingtonpost.com/education/2025/04/24/ice-arrest-mahmoud-khalil-no-warrant/",
+      "url_date": "2025-04-24",
+      "candidate_window": "W5",
+      "first_paragraph": 2605,
+      "last_paragraph": 2733
+    },
+    {
+      "url": "https://www.washingtonpost.com/education/2025/05/07/columbia-university-library-gaza-protest/",
+      "url_date": "2025-05-07",
+      "candidate_window": "W5",
+      "first_paragraph": 2734,
+      "last_paragraph": 2866
+    },
+    {
+      "url": "https://www.washingtonpost.com/immigration/2025/04/22/mahmoud-khalil-columbia-palestinian-activist-son-birth/",
+      "url_date": "2025-04-22",
+      "candidate_window": "W5",
+      "first_paragraph": 2867,
+      "last_paragraph": 2997
+    }
+  ]
+}
